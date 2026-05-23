@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" ry="112" fill="#FF8A3D"/>
+  <rect x="48" y="304" width="416" height="48" rx="24" fill="#A14400" opacity="0.32"/>
+  <text x="256" y="358"
+        text-anchor="middle"
+        font-family="Fredoka, 'Baloo 2', Nunito, Helvetica, Arial, sans-serif"
+        font-weight="700"
+        font-size="320"
+        fill="#FFFFFF">B</text>
+</svg>
